@@ -1,0 +1,26 @@
+iReload
+Copyright (c) 2026 STTEK
+
+iReload (its source code, documentation, and own data) is licensed under the Creative Commons
+Attribution-NonCommercial 4.0 International License (CC BY-NC 4.0):
+
+    https://creativecommons.org/licenses/by-nc/4.0/
+    Legal code: https://creativecommons.org/licenses/by-nc/4.0/legalcode
+
+You may copy, share, and adapt iReload for noncommercial purposes, if you give appropriate credit
+(name iReload and STTEK, link to https://ireload.net/ and to the license) and indicate what you
+changed. Commercial use (selling iReload or a work based on it, or using it in a paid product or
+service) needs the copyright holder's written permission. Builds sold through an app store by the
+copyright holder do not change the license of the source code.
+
+Not covered by this license, and kept under their owners' terms: texts and data taken from other
+sources, including Gordon's Reloading Tool's interface texts and translations, and the load data
+and product data published by component makers; and the third-party components listed in
+THIRD-PARTY-NOTICES.txt.
+
+NO WARRANTY. iReload is provided "as is", without warranty of any kind, express or implied,
+including fitness for a particular purpose. Its results are computer predictions, not load data,
+and can be wrong. Handloading is dangerous: always work from current load data published by the
+component makers, and never exceed their maximum charges. You use iReload, and any ammunition you
+make, entirely at your own risk; to the extent the law allows, its authors are not liable for any
+damage, injury, or death arising from its use (see also sections 5 and 6 of the legal code).
