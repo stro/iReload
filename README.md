@@ -1,15 +1,14 @@
 # iReload
 
-**Interior ballistics for handloaders.** 
+Website: https://ireload.net
 
-Enter a cartridge, a bullet, a powder, and a charge, and iReload predicts
-the chamber pressure, the muzzle velocity, and how the powder burns, before you go to the range. Back from the range,
-record what your chronograph measured and see how the load compares.
+**Interior ballistics for handloaders.**
+
+iReload is an interior ballistics calculator. It's a computer estimation of how the cartridge and the bullet behave
+inside the barrel during the shot.
 
 iReload is made for handloaders who already work from published load data. It helps you understand a load, plan a
 charge ladder, and notice pressure trouble early. It does not replace the powder and bullet makers' published data.
-
-Website: https://ireload.net
 
 ## What it does
 
@@ -17,19 +16,15 @@ Website: https://ireload.net
   velocity and energy.
 - Charge ladders: a series of charges at once, with the pressure and velocity of each.
 - Comes with over 1,000 calibers (C.I.P. and SAAMI dimensions and pressures), over 3,100 bullets from 18 makers, and
-  over 400 powders, about 150 of them with models fitted to their makers' published loads.
-- Records measurements shot by shot, typed in or imported from Labradar, Garmin Xero, MagnetoSpeed, Caldwell, and
-  ProChrono exports.
-- A load library with each load's history, a gun database, printable load reports, and results export as CSV, JSON,
-  or XML.
-- Shares loads with your other computers running iReload on the local network.
-- Opens and exports load files of Gordon's Reloading Tool (GRT), imports GRT's database and QuickLOAD's data, and
-  runs GRT plugins.
+  over 400 powders, about 150 of them fitted to their makers' published loads.
+- Records measurements shot by shot, typed in or imported from popular chronographs.
+- A load library with each load's history, a gun database, and printable load reports.
+- Shares loads with your other computers, tablets, and phones on the local network.
 - No account, no advertising, no tracking: your data stays on your computer.
 
 ## Download
 
-The newest version for each platform. Until the first release, 1.100, these are development versions (betas).
+The newest version for each platform. These are development (beta) versions at this stage.
 
 | Platform | Download |
 |---|---|
@@ -40,21 +35,31 @@ The newest version for each platform. Until the first release, 1.100, these are 
 | macOS, Intel | [Installer](https://ireload.net/downloads/latest/macos-x64) · [zip](https://ireload.net/downloads/latest/macos-x64-zip) |
 | Linux x64 | [tar.gz](https://ireload.net/downloads/latest/linux-x64) |
 | Linux ARM64 | [tar.gz](https://ireload.net/downloads/latest/linux-arm64) |
-| Android | [APK](https://ireload.net/downloads/latest/android), for phones without Google Play (see [Mobile](#mobile)) |
+| Android | [APK](https://ireload.net/downloads/latest/android), for phones without Google Play (see [Get on mobile](#get-on-mobile)) |
 
-Every version, with its release notes and SHA-256 checksums: https://ireload.net/downloads/ (and this
-repository's Releases).
+Every version, with its release notes and SHA-256 checksums: https://ireload.net/downloads/ and the
+[releases on GitHub](https://github.com/stro/iReload/releases).
 
-The macOS packages are signed with a Developer ID and notarized by Apple, so macOS opens them without a warning.
 iReload checks for a newer version once a day (you can turn this off in the preferences).
 
-## Mobile
+## Get on mobile
 
-iReload for phones and tablets is in beta testing through Google Play and Apple's TestFlight. It syncs
-loads, your own entries, and your guns with iReload on your computer over your own network, and sends nothing anywhere
-else.
+iReload for phones and tablets is in beta testing through Google Play and Apple's TestFlight. It syncs loads, your own
+entries, and your guns with iReload on your computer over your own network, and sends nothing anywhere else.
 
-To join the Android beta (Android 7.0 or newer):
+### On phones and tablets
+
+- Simulates a load: pressure and velocity along the barrel, peak pressure against the cartridge's maximum, muzzle
+  velocity and energy.
+- Charge ladders: a series of charges at once, with the pressure and velocity of each.
+- Comes with the calibers, bullets, and powders iReload ships; your own entries come with the sync.
+- Records measurements shot by shot: velocities and pressures, shot groups, notes, and pictures.
+- Keeps your loads with each load's history: every saved change, when and on which device.
+- Syncs loads, your own entries, and your guns with iReload on your computer (Windows, macOS, Linux) over your own
+  network.
+- No account, no advertising, no tracking: the app sends nothing anywhere but that sync, and works offline.
+
+### Android (Google Play)
 
 1. Join the testers' group, [ireload@googlegroups.com](https://groups.google.com/g/ireload) (Join group), with the
    Google account your phone or tablet uses.
@@ -63,16 +68,22 @@ To join the Android beta (Android 7.0 or newer):
 3. Install iReload from [Google Play](https://play.google.com/store/apps/details?id=net.ireload). Play updates it like
    any other app.
 
-To join the iPhone and iPad beta (iOS and iPadOS 15.0 or newer):
+### iPhone and iPad (TestFlight)
 
 1. Install [TestFlight](https://apps.apple.com/app/testflight/id899247664) from the App Store.
 2. On the iPhone or iPad, open [the iReload beta's invitation](https://testflight.apple.com/join/4aBJ9x8F) and choose
    Accept, then Install. TestFlight updates it when a new beta comes out.
 
+Android 7.0 or newer; iOS and iPadOS 15.0 or newer. The Android app is also on
+[the downloads page](https://ireload.net/downloads/latest/android) as an APK, for phones without Google Play.
+
 ## Safety
 
 Reloading is at your own risk. A simulation is an estimate: real pressures depend on your components, lots, and gun.
 Always start with the published starting load, work up carefully, and watch for pressure signs.
+
+iReload is not affiliated with Gordon's Reloading Tool, QuickLOAD, C.I.P., or SAAMI. Their names are used only to
+describe compatibility and data sources.
 
 ## Privacy
 
@@ -93,8 +104,5 @@ components it includes.
 The [FAQ](https://ireload.net/faq/) answers the common ones. Anything else: st@sttek.com
 
 ---
-
-iReload is not affiliated with Gordon's Reloading Tool, QuickLOAD, C.I.P., or SAAMI. Their names are used only to
-describe compatibility and data sources.
 
 © 2026 STTEK
