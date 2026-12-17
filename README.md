@@ -50,9 +50,9 @@ iReload checks for a newer version once a day (you can turn this off in the pref
 
 ## Mobile
 
-iReload for phones and tablets is in beta testing on Google Play; iPhone and iPad follow soon through Apple's
-TestFlight. It syncs loads, your own entries, and your guns with iReload on your computer over your own network, and
-sends nothing anywhere else.
+iReload for phones and tablets is in beta testing through Google Play and Apple's TestFlight. It syncs
+loads, your own entries, and your guns with iReload on your computer over your own network, and sends nothing anywhere
+else.
 
 To join the Android beta (Android 7.0 or newer):
 
@@ -62,6 +62,12 @@ To join the Android beta (Android 7.0 or newer):
    choose Become a tester.
 3. Install iReload from [Google Play](https://play.google.com/store/apps/details?id=net.ireload). Play updates it like
    any other app.
+
+To join the iPhone and iPad beta (iOS and iPadOS 15.0 or newer):
+
+1. Install [TestFlight](https://apps.apple.com/app/testflight/id899247664) from the App Store.
+2. On the iPhone or iPad, open [the iReload beta's invitation](https://testflight.apple.com/join/4aBJ9x8F) and choose
+   Accept, then Install. TestFlight updates it when a new beta comes out.
 
 ## Safety
 

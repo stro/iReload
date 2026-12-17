@@ -44,7 +44,7 @@ Yes! GRT plugins have a well-documented protocol, so it was easy to implement.
 
 ### Is iReload free?
 
-iReload desktop and Android apps are free. A future iOS app may have a nominal price.
+iReload desktop and Android apps are free. A future iOS app may have a nominal price. The iOS beta is free.
 
 There are also no ads, no personal information selling, or anything like that.
 
