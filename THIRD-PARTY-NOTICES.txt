@@ -19,6 +19,7 @@ ANGLE (Windows graphics)            BSD-3     Copyright (c) 2002 The ANGLE Proje
 SQLitePCLRaw                        Apache-2.0  Copyright (c) 2014-2024 SourceGear, LLC
 SQLite                              Public domain (https://sqlite.org/copyright.html)
 Inter font                          SIL Open Font License 1.1  Copyright (c) 2016 The Inter Project Authors
+Open Sans font (Android)            SIL Open Font License 1.1  Copyright 2020 The Open Sans Project Authors
 
 The license texts:
 
