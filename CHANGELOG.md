@@ -2,6 +2,21 @@
 
 iReload's releases, newest first. All 1.99.x versions are public betas. Downloads: https://ireload.net/downloads/
 
+## 1.99.355 (2026-12-23)
+
+- External ballistics: "Add trajectory" gives a load a Trajectory tab with the bullet's path, wind drift, velocity,
+  and energy by distance, from the measured, calculated, or entered muzzle velocity. Phones and tablets have it too.
+- A new trajectory is zeroed at 200 m/yd for a rifle and at 25 for a handgun; it takes the air, the wind, and the
+  shot angle into account, and shows the vertical spread the velocity SD causes.
+- Extras › External ballistics opens the calculation in a window of its own, and the trajectory prints with the load.
+- A choice of burn law: the classical linear law (n = 1), as before, or Vieille's power law (n = 0.8) with iReload's
+  own powder models. Choose it per load in the propellant block's first row; Preferences › Calculation sets the
+  default. The results always show which law was used. Powders too fast for the power law use the linear law.
+- Powder models refitted on case capacities measured from real cases (.223 Remington, 9×19mm, .308 Winchester,
+  .30-06 Springfield, and .300 Winchester Magnum).
+- GRT settings import: recent files saved relative to GRT's folder now open.
+- Ukrainian translation updated.
+
 ## 1.99.352 (2026-12-21)
 
 - File › New asks for the caliber, bullet, and powder, and can suggest a loading ladder between Pmax −15% and Pmax.
