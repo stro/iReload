@@ -2,6 +2,19 @@
 
 iReload's releases, newest first. All 1.99.x versions are public betas. Downloads: https://ireload.net/downloads/
 
+## 1.99.356 (2026-12-24)
+
+- Trajectory for loading ladders: every charge in one chart, flown with the sights zeroed for the charge selected in
+  the ladder bar, and a ladder table with each charge's muzzle velocity, its impact at the ladder's distance, how far
+  that is from the selected charge, and its velocity and energy there.
+- Additional data for bullet lengths, for bullets whose makers publish none; the bullet's description names the
+  source. The length estimate for the rest is better too.
+- Powder models refitted with these lengths under both burn laws. Under the power law, the fast pistol and shotgun
+  powders now have models of their own (with less bore resistance), so they no longer fall back to the linear law.
+- Fixed: a load whose bullet starts moving only after the bore resistance is overcome showed no charts under the
+  power law.
+- The load tab's right-click menu has "Copy full file path".
+
 ## 1.99.355 (2026-12-23)
 
 - External ballistics: "Add trajectory" gives a load a Trajectory tab with the bullet's path, wind drift, velocity,
