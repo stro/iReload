@@ -2,6 +2,29 @@
 
 iReload's releases, newest first. All 1.99.x versions are public betas. Downloads: https://ireload.net/downloads/
 
+## 1.99.357 (2026-12-29)
+
+- Shotshells: iReload now has its own powder models for shotgun powders, fitted to the makers' published shotshell
+loads. Preferences › "iReload's shotshell model" turns them off, and they're on by default.
+- The 12 gauge models are fitted to 2¾" lead loads. Other gauges and hull lengths are modeled from those, and the
+.410's powders (Alliant 410, H110, IMR 4227, and Lil'Gun) have models of their own.
+- Vectan's shotgun powders are added from BPI's load guide, and ADI's from its 9th edition.
+- Shotshell loads show only the inputs a shotshell uses, with shotshell labels and help texts, as GRT does. The export
+leaves out the rows that don't apply, and a shotshell's .grtload is saved as GRT saves it.
+- Loading ladders stop at the powder maker's maximum charge where the maker publishes one.
+- More powder models:
+- fitted for the first time: ADI AR 2206, AP50N, and AP100; Vihtavuori N105 and N540; Alliant BE-86; and Shooters
+World Auto Pistol;
+- refit to Vihtavuori's online load data and Shooters World's 2023 guide, with Shooters World's own powder data;
+- estimated powders now work under the power law too.
+- Lovex and Shooters World powders sold under several names are now linked as the same powder.
+- Bullets: X-Treme's plated bullets are added, and more bullets have published or measured lengths.
+- New calibers: 6.5 STW, 6.5×58mmR Krag, the Canadian Magnums, 8×50mmR Siamese (Type 45), and 8mm JDJ.
+- GRT compatibility: copy and paste in measurement lists use GRT's format, so measurements copy between GRT and
+iReload. Paste goes before the right-clicked row, and the input check gives GRT's error for a too-low shot-start
+pressure.
+- macOS: the installer can install for the current user only, into ~/Applications, with no administrator password.
+
 ## 1.99.356 (2026-12-24)
 
 - Trajectory for loading ladders: every charge in one chart, flown with the sights zeroed for the charge selected in
