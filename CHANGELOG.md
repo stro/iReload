@@ -2,6 +2,29 @@
 
 iReload's releases, newest first. All 1.99.x versions are public betas. Downloads: https://ireload.net/downloads/
 
+## 1.99.358 (2026-12-31)
+
+- Calibers: 92 more from Cartridges of the World (18th edition), with the book's misprints corrected, and the
+.338 EnABELR and 6×47mm Lapua from Peterson's drawings. The caliber database shows the case type, can hide
+obsolete cartridges, and has Expand all / Collapse all.
+- Bullets: Remington, Prvi Partizan, Woodleigh, Norma, RWS, GECO, DoubleTap, Quality Cartridge, The Cast Bullet
+Shop, Lightning Ammo, and Chey-Cast; Lyman's, Lee's, and RCBS's cast designs, linked to their molds, with Lyman's
+measured G1s; more Speer bullets from the 14th edition. More bullets have caliper-measured lengths.
+- File › Submit bullet measurements: send your own caliper-measured bullets for review, all in one upload.
+Bullets already sent are left out until you change them.
+- Powder models refit to the new bullet lengths under both burn laws.
+- Databases: a simple propellant list (each maker's powders in one folder), the star header shows favorites only
+or everything, sorting by any column gives one list (a third click brings the folders back), a Comment row in
+the details, and bullet details in the loads' units. A double-click in a database opened for browsing applies
+the entry to the current load after asking.
+- Your own bullets and powders from your GRT files show as User, not GRT. The GRT import leaves out your bullets
+that match a shipped bullet.
+- Mobile: bullet and powder databases with search, details, and favorites, and "Show favorite items only".
+- macOS: when sync fails with "No route to host", iReload points to the Local Network permission and opens its
+settings.
+- Every window stays on its screen. Scroll bars follow the system's setting.
+- Windows 7: the 64-bit installer's default folder is Program Files\iReload.
+
 ## 1.99.357 (2026-12-29)
 
 - Shotshells: iReload now has its own powder models for shotgun powders, fitted to the makers' published shotshell
